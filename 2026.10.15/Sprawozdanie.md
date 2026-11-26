@@ -1,4 +1,4 @@
-# QGIS - obliczanie NDVI
+# Mapy wysokorozdzielcze - CIR
 
 ## Cel ćwiczenia
 
