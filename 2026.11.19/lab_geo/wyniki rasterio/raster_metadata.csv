@@ -1,0 +1,7 @@
+﻿pasmo,driver,width,height,bands,dtype,CRS,resolution,NoData,bounds,transform
+Red (B04),GTiff,2083,1717,1,float32,EPSG:4326,"(8.999231877100454e-05, 8.998019801979886e-05)",,"BoundingBox(left=17.895355, bottom=50.591084, right=18.082809, top=50.74558)","| 0.00, 0.00, 17.90|
+| 0.00,-0.00, 50.75|
+| 0.00, 0.00, 1.00|"
+NIR (B08),GTiff,2083,1717,1,float32,EPSG:4326,"(8.999231877100454e-05, 8.998019801979886e-05)",,"BoundingBox(left=17.895355, bottom=50.591084, right=18.082809, top=50.74558)","| 0.00, 0.00, 17.90|
+| 0.00,-0.00, 50.75|
+| 0.00, 0.00, 1.00|"
